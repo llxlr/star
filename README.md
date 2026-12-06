@@ -1564,6 +1564,7 @@
 
 ## Kotlin
 
+- [Eynnzerr/TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) - 基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块
 - [lTwTlol/Auto_Vtb_beta](https://github.com/lTwTlol/Auto_Vtb_beta) - No description
 - [tsunehimatoi/psd2live](https://github.com/tsunehimatoi/psd2live) - Turn layered PSDs into editable Live2D models — automatic rigging, mesh/deformer generation, physics, animation, and .cmo3/ .moc3 export.
 - [leonlatsch/Photok](https://github.com/leonlatsch/Photok) - Private photo vault for Android
